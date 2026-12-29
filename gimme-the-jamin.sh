@@ -3,6 +3,8 @@
 set -xe
 
 SCRIPT_DIR=$(readlink -f $(dirname ${0}))
+F021_REASON="this installs the K2 Plus feature set"
+. ${SCRIPT_DIR}/scripts/not-on-f021.sh
 
 # Pin install root + HOME — see no-carto.sh for the full diagnosis. Without
 # this, fresh-wipe printers have $HOME=/root and moonraker/cartographer

@@ -2,6 +2,8 @@
 set -e
 
 SCRIPT_DIR="$(readlink -f $(dirname $0))"
+F021_REASON="the probe positions are for the 350 mm bed"
+. ${SCRIPT_DIR}/../../scripts/not-on-f021.sh
 
 cd ${SCRIPT_DIR}
 

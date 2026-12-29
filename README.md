@@ -6,6 +6,20 @@ This is the actively-maintained continuation of [CampbellFabrications/k2-improve
 
 In the `features` folder you will find install scripts for each of the features, if you'd rather install them individually.
 
+## Standard K2 (F021)
+
+This project is written for the K2 Plus. On a standard K2, the two "install
+everything" scripts and the features that would not suit it stop with a
+message and change nothing.
+
+| Feature | Standard K2 |
+| --- | --- |
+| `k2-base-print-flow` | Made for it: keeps the filament loaded between prints. See its [README](features/k2-base-print-flow/README.md) for what has been tested |
+| `kamp`, `resonance-tester` | Positions and speed limits now follow the printer's own; not yet run on a standard K2 |
+| `better-init`, `better-root`, `entware`, `moonraker`, `fluidd`, `obico`, `secure-auth`, `skip-setup`, `webcam-fix`, `nozzle-cam` | Unchanged and not tested on a standard K2 |
+| `cartographer`, `prtouch-z`, `axis_twist_compensation`, `screws_tilt_adjust` | Not for it: set up for the 350 mm bed |
+| `macros/*` | Not for it: they rely on K2 Plus macros, or replace the stock pause and resume |
+
 ## DISCLAIMER
 
 Use at your own risk, I'm not responsible for fires or broken dreams.  But you do get to keep both halves if something breaks.
