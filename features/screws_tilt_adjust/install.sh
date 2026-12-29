@@ -2,6 +2,8 @@
 set -e
 
 SCRIPT_DIR=$(readlink -f $(dirname ${0}))
+F021_REASON="the screw positions are for the 350 mm bed"
+. ${SCRIPT_DIR}/../../scripts/not-on-f021.sh
 
 ln -sf ${SCRIPT_DIR}/screws_tilt_adjust.py \
     ~/klipper/klippy/extras/screws_tilt_adjust.py

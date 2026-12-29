@@ -3,6 +3,8 @@
 set -e
 
 SCRIPT_DIR="$(readlink -f $(dirname $0))"
+F021_REASON="it needs Z_TILT_ADJUST, which this model does not have"
+. ${SCRIPT_DIR}/../../../scripts/not-on-f021.sh
 
 test -d ~/printer_data/config/custom || mkdir -p ~/printer_data/config/custom
 

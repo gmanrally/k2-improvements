@@ -2,6 +2,8 @@
 set -e
 
 SCRIPT_DIR=$(readlink -f $(dirname ${0}))
+F021_REASON="the mesh and homing settings are for the 350 mm bed"
+. ${SCRIPT_DIR}/../../scripts/not-on-f021.sh
 
 # Pin install root — see features/moonraker/install.sh for the diagnosis.
 # When invoked from no-carto.sh / gimme-the-jamin.sh this is already set;

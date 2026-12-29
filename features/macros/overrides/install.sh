@@ -2,6 +2,8 @@
 set -e
 
 SCRIPT_DIR=$(readlink -f $(dirname ${0}))
+F021_REASON="it replaces the stock PAUSE and RESUME, which park the head and recover the CFS"
+. ${SCRIPT_DIR}/../../../scripts/not-on-f021.sh
 
 test -f ~/printer_data/config/custom/main.cfg || touch ~/printer_data/config/custom/main.cfg
 
